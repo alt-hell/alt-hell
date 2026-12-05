@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263D50,35:547889,70:9C9A91,100:E7B69B&height=210&section=header&text=Sohail%20Ansari&fontSize=50&fontColor=FFF8EF&fontAlignY=38&desc=DATA%20SCIENTIST%20%E2%80%A2%20AI%2FML%20ENGINEER%20%E2%80%A2%20GENERATIVE%20AI&descAlignY=63&descSize=14&descColor=F8E9DD" width="100%" alt="Sohail Ansari — Data Scientist and AI Engineer" />
-
-<img src="./assets/section_20251229_172446_69523ace6ade2.png" width="100%" alt="Peaceful countryside railway beside a river at sunset" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263D50,35:547889,70:9C9A91,100:E7B69B&height=210&section=header&text=Sohail%20Ansari&fontSize=50&fontColor=FFF8EF&fontAlignY=38&desc=DATA%20SCIENTIST%20%E2%80%A2%20AI%2FML%20ENGINEER%20%E2%80%A2%20GENERATIVE%20AI&descAlignY=63&descSize=14&descColor=F8E9DD&animation=twinkling" width="100%" alt="Sohail Ansari — Data Scientist and AI Engineer" />
 
 ### *A quiet mind. Curious by nature. Building with data.*
 
@@ -24,6 +22,10 @@
 
 ## 01 / A LITTLE ABOUT ME
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263D50,45:547889,100:9C9A91&height=115&section=header&text=PEOPLE%20%2B%20DATA%20%2B%20CURIOSITY&fontSize=22&fontColor=FFF8EF&fontAlignY=42&desc=TEACHING%20%E2%80%A2%20BUILDING%20%E2%80%A2%20EXPLORING&descAlignY=70&descSize=11&descColor=F8E9DD&animation=twinkling" width="100%" alt="Animated introduction banner: people, data, and curiosity" />
+</div>
+
 Hello, I'm **Sohail Ansari** — a Data Scientist and AI professional with **3+ years of experience** in the data and technology domain.
 
 I currently work as a **Data Science Faculty at Red & White Skill Education**, where I teach, mentor, and guide aspiring professionals in Data Science, Machine Learning, Artificial Intelligence, and practical technology implementation.
@@ -41,11 +43,11 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 
 ---
 
-<div align="center">
-<img src="./assets/images%20(1).jfif" width="72%" alt="Twilight sky over a quiet countryside" />
-</div>
-
 ## 02 / THE TOOLKIT
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:547889,50:829A91,100:263D50&height=115&section=header&text=THE%20TOOLS%20BEHIND%20THE%20WORK&fontSize=21&fontColor=FFF8EF&fontAlignY=42&desc=PYTHON%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20GENERATIVE%20AI&descAlignY=70&descSize=11&descColor=F8E9DD&animation=twinkling" width="100%" alt="Animated toolkit banner: Python, machine learning, and generative AI" />
+</div>
 
 *Tools are only as good as the questions we ask with them.*
 
@@ -141,11 +143,11 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 
 ---
 
-<div align="center">
-<img src="./assets/images%20(2).jfif" width="72%" alt="A quiet railway station at night" />
-</div>
-
 ## 03 / ENGINEERING FOCUS
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=pulse&color=0:B77F70,50:CE9B76,100:547889&height=115&section=header&text=QUESTIONS%20INTO%20SYSTEMS&fontSize=22&fontColor=FFF8EF&fontAlignY=42&desc=MODEL%20%E2%80%A2%20MEASURE%20%E2%80%A2%20IMPROVE&descAlignY=70&descSize=11&descColor=FFF8EF&animation=twinkling" width="100%" alt="Animated engineering focus banner: model, measure, improve" />
+</div>
 
 | Field | What I explore |
 |:--|:--|
@@ -161,6 +163,10 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 ---
 
 ## 04 / FROM DATA TO INTELLIGENCE
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:829A91,50:547889,100:263D50&height=115&section=header&text=RAW%20DATA%20TO%20REAL%20IMPACT&fontSize=22&fontColor=FFF8EF&fontAlignY=42&desc=COLLECT%20%E2%80%A2%20LEARN%20%E2%80%A2%20DEPLOY%20%E2%80%A2%20EVOLVE&descAlignY=70&descSize=11&descColor=F8E9DD&animation=twinkling" width="100%" alt="Animated data workflow banner: collect, learn, deploy, evolve" />
+</div>
 
 ```text
   DATA SOURCES
@@ -197,11 +203,11 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 
 ---
 
-<div align="center">
-<img src="./assets/images%20(3).jfif" width="72%" alt="Sunset over an open field" />
-</div>
-
 ## 05 / SELECTED PROJECTS
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:263D50,50:547889,100:B77F70&height=115&section=header&text=IDEAS%20IN%20MOTION&fontSize=23&fontColor=FFF8EF&fontAlignY=42&desc=EXPERIMENTS%20BECOME%20USEFUL%20TOOLS&descAlignY=70&descSize=11&descColor=F8E9DD&animation=twinkling" width="100%" alt="Animated project banner: ideas in motion, experiments becoming tools" />
+</div>
 
 *Ideas become interesting when they turn into something people can use.*
 
@@ -220,11 +226,11 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 
 ---
 
-<div align="center">
-<img src="./assets/images.jfif" width="72%" alt="Colorful city skyline at dusk" />
-</div>
-
 ## 06 / GITHUB GARDEN
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:547889,50:829A91,100:CE9B76&height=115&section=header&text=A%20GARDEN%20OF%20CONTRIBUTIONS&fontSize=21&fontColor=FFF8EF&fontAlignY=42&desc=CODE%20%E2%80%A2%20CONSISTENCY%20%E2%80%A2%20CURIOSITY&descAlignY=70&descSize=11&descColor=FFF8EF&animation=twinkling" width="100%" alt="Animated GitHub banner: code, consistency, and curiosity" />
+</div>
 
 <div align="center">
 
@@ -240,6 +246,10 @@ I enjoy transforming raw data into meaningful insights and building intelligent 
 ---
 
 ## 07 / CURRENTLY EXPLORING
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=blur&color=0:B77F70,50:547889,100:263D50&height=115&section=header&text=WHAT%E2%80%99S%20NEXT%3F&fontSize=24&fontColor=FFF8EF&fontAlignY=42&desc=RAG%20%E2%80%A2%20AGENTS%20%E2%80%A2%20EVALUATION%20%E2%80%A2%20MLOPS&descAlignY=70&descSize=11&descColor=F8E9DD&animation=twinkling" width="100%" alt="Animated learning banner: RAG, agents, evaluation, and MLOps" />
+</div>
 
 - Advanced RAG architectures and retrieval optimization
 - Agentic AI and multi-agent systems
