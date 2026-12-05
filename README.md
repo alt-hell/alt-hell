@@ -12,7 +12,7 @@ The Person Behind the Pixels
 Curiosity is the interface. Data is the language. Innovation is the output.
 
 </div> <div align="center"> <table width="100%"> <tr> <td width="60%" valign="middle">
-Hey, I'm Sohail
+Hey,
 
 I'm Sohail Ansari, a Data Science Faculty and AI/ML enthusiast who enjoys turning raw information into meaningful insights and practical intelligent systems.
 
