@@ -6,12 +6,12 @@
 
 <br/><br/>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="320" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:2A1B4F,100:7A3E7E&height=120&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 01 · ABOUT"/> <br/> <div align="center">
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="100%" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:2A1B4F,100:7A3E7E&height=120&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 01 · ABOUT"/> <br/> <div align="center">
 The Person Behind the Pixels
 
 Curiosity is the interface. Data is the language. Innovation is the output.
 
-</div> <div align="center"> <table> <tr> <td width="60%" valign="middle">
+</div> <div align="center"> <table width="100%"> <tr> <td width="60%" valign="middle">
 Hey, I'm Sohail
 
 I'm Sohail Ansari, a Data Science Faculty and AI/ML enthusiast who enjoys turning raw information into meaningful insights and practical intelligent systems.
@@ -31,11 +31,7 @@ My Tech Universe
 
 <sub>Tools are the medium / thinking is the superpower</sub>
 
-<br/> <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="420" alt="Animated floating tech stack"/>
-
-<br/><br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="64" alt=""/> <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="64" alt=""/> </div> <br/> <div align="center"> <table> <tr> <td width="50%" valign="top" align="center">
+<br/> <table width="100%"> <tr> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100%" alt=""/></td> <td align="center" width="14%"><img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100%" alt=""/></td> </tr> </table> </div> <br/> <div align="center"> <table width="100%"> <tr> <td width="50%" valign="top" align="center">
 
 <sub><b>PROGRAMMING & DATA</b></sub>
 
@@ -88,7 +84,7 @@ Featured Projects
 
 <sub>Ideas in motion / experiments turned into built work</sub>
 
-<br/> <img src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="380" alt="Animated multitasking workspace"/> </div> <br/> <div align="center"> <table> <tr> <td width="50%" valign="top">
+<br/> <table width="100%"> <tr> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="100%" alt="Animated multi-screen analysis"/></td> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="100%" alt="Animated AI hacker scene"/></td> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100%" alt="Animated skills"/></td> </tr> </table> </div> <br/> <div align="center"> <table width="100%"> <tr> <td width="50%" valign="top">
 
 <sub><b>AI / INTERVIEW</b></sub>
 
@@ -137,20 +133,18 @@ The lab is always active. I keep exploring new concepts, testing approaches, and
 
 </td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D9667A,50:7A3E7E,100:2A1B4F&height=120&section=header&text=CHAPTER%2004%20%C2%B7%20NEXT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 04 · NEXT"/> <br/> <div align="center">
 What's Next?
-<br/> <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="360" alt="Animated 3D statistics"/>
+<br/> <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="100%" height="260" alt="Animated wave statistics"/>
 
 <br/><br/>
 
-<table> <tr> <td align="center" width="20%"><sub><b>RAG</b></sub><br/><br/>Advanced retrieval, reranking, and grounded generation</td> <td align="center" width="20%"><sub><b>AGENTS</b></sub><br/><br/>Agentic AI and multi-agent collaboration</td> <td align="center" width="20%"><sub><b>LLM LAB</b></sub><br/><br/>Evaluation, reliability, and performance</td> <td align="center" width="20%"><sub><b>MLOPS</b></sub><br/><br/>Deployment and production workflows</td> <td align="center" width="20%"><sub><b>PYTORCH</b></sub><br/><br/>Deeper foundations and intelligent applications</td> </tr> </table> <br/>
+<table width="100%"> <tr> <td align="center" width="25%"><sub><b>MLOPS</b></sub><br/><br/>Deployment, monitoring, and production workflows</td> <td align="center" width="25%"><sub><b>FINE-TUNING</b></sub><br/><br/>LoRA, PEFT, and adapting open models to real tasks</td> <td align="center" width="25%"><sub><b>MULTIMODAL AI</b></sub><br/><br/>Vision and language models working together</td> <td align="center" width="25%"><sub><b>TEACHING</b></sub><br/><br/>Turning projects into hands-on lessons and workshops</td> </tr> </table> <br/>
 Learn deeply. Build boldly. Share generously.
 </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:2A1B4F,100:3E8E9C&height=120&section=header&text=CHAPTER%2005%20%C2%B7%20CONNECT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=twinkling" alt="CHAPTER 05 · CONNECT"/> <div align="center">
 Let's Connect
 
 Building something meaningful in Data or AI? Let's connect, exchange ideas, and create.
 
-<br/> <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="400" alt="Animated night scene"/>
-
-<br/><br/>
+<br/>
 
 <a href="https://github.com/alt-hell"><img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-FFF1E0?style=for-the-badge&logo=github&logoColor=2A1B4F&labelColor=FFF1E0&color=FFF1E0" alt="GitHub profile"/></a> <a href="https://github.com/alt-hell?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore%20the%20Lab-1B1B3A?style=for-the-badge&logo=github&logoColor=FFF1E0&labelColor=1B1B3A&color=7A3E7E" alt="Explore repositories"/></a>
 
