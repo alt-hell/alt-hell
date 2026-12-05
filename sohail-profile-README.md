@@ -6,7 +6,7 @@
   <a href="https://github.com/alt-hell?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repositories-1E1B4B?style=for-the-badge&logo=github&logoColor=EDE9FE" alt="Explore repositories" /></a>
 </div>
 
-## 👋 About Me
+##  About Me
 
 I'm **Sohail Ansari**, a Data Science Faculty and AI/ML engineer focused on turning data into useful, reliable, and understandable solutions.
 
@@ -24,7 +24,7 @@ sohail = {
 }
 ```
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter&theme=dark" alt="Languages and developer tools" />
@@ -42,7 +42,7 @@ sohail = {
 
 **Visualization & Deployment:** Power BI · Excel · Matplotlib · Seaborn · Plotly · MySQL · FastAPI · Streamlit · Docker
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | About | Stack / Focus |
 |---|---|---|
@@ -57,7 +57,7 @@ sohail = {
   <a href="https://github.com/alt-hell?tab=repositories"><img src="https://img.shields.io/badge/View_All_Projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </p>
 
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alt-hell&show_icons=true&hide_border=true&rank_icon=github&bg_color=080B1A&title_color=C4B5FD&icon_color=67E8F9&text_color=E2E8F0" alt="GitHub stats" />
@@ -68,7 +68,7 @@ sohail = {
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=alt-hell&bg_color=080B1A&color=C4B5FD&line=67E8F9&point=F0ABFC&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 </div>
 
-## 🌱 Current Learning
+##  Current Learning
 
 - Advanced RAG: retrieval, reranking, evaluation, and grounded generation
 - Agentic AI and tool-using workflows
@@ -76,7 +76,7 @@ sohail = {
 - MLOps: deployment, monitoring, and production-ready ML
 - Deeper PyTorch foundations and intelligent applications
 
-## 📬 Connect
+##  Connect
 
 <p align="center">
   <a href="https://github.com/alt-hell"><img src="https://img.shields.io/badge/GitHub-alt--hell-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
