@@ -61,7 +61,7 @@ My Tech Universe
 
 <sub><b>DEEP LEARNING & VISION</b></sub>
 
-<img height="42" src="https://skillicons.dev/icons?i=pytorch,tensorflow,keras,opencv&theme=dark" alt="PyTorch, TensorFlow, Keras, and OpenCV"/>
+<img height="42" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, and OpenCV"/>
 
 <sub>Neural Networks · CNN · RNN<br/>Computer Vision · OpenCV · Image Processing<br/>TensorFlow · PyTorch · Keras</sub>
 
@@ -85,7 +85,7 @@ My Tech Universe
 
 <sub><b>BUILD & DEPLOY</b></sub>
 
-<img height="42" src="https://skillicons.dev/icons?i=fastapi,docker,streamlit,html,css&theme=dark" alt="FastAPI, Docker, Streamlit, HTML, and CSS"/>
+<img height="42" src="https://skillicons.dev/icons?i=fastapi,docker,html,css&theme=dark" alt="FastAPI, Docker, HTML, and CSS"/>
 
 <sub>FastAPI · Docker · Streamlit<br/>Git & GitHub · Jupyter Notebook<br/>VS Code · MySQL</sub>
 
