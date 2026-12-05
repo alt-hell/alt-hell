@@ -6,10 +6,7 @@
 
 <br/><br/>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="320" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,50:D9667A,100:FAD7A0&height=2&section=header" alt=""/> <br/> <div align="center">
-
-<sub><b>CHAPTER 01</b>  ·  ABOUT</sub>
-
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="320" alt="Animated hello"/> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:2A1B4F,100:7A3E7E&height=120&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 01 · ABOUT"/> <br/> <div align="center">
 The Person Behind the Pixels
 
 Curiosity is the interface. Data is the language. Innovation is the output.
@@ -29,10 +26,7 @@ I believe technology becomes powerful when knowledge is shared and ideas are put
 
 <sub><b>ROLE</b></sub><br/>Data Science Faculty<br/><br/> <sub><b>ORGANIZATION</b></sub><br/>Red & White Skill Education<br/><br/> <sub><b>EXPERIENCE</b></sub><br/>3+ Years<br/><br/> <sub><b>EDUCATION</b></sub><br/>BCA — ISBM
 
-</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FAD7A0,50:D9667A,100:0B1026&height=2&section=header" alt=""/> <br/> <div align="center">
-
-<sub><b>CHAPTER 02</b>  ·  TECH UNIVERSE</sub>
-
+</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1B4F,50:7A3E7E,100:D9667A&height=120&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 02 · TECH UNIVERSE"/> <br/> <div align="center">
 My Tech Universe
 
 <sub>Tools are the medium / thinking is the superpower</sub>
@@ -89,10 +83,7 @@ My Tech Universe
 
 <sub>FastAPI · Docker · Streamlit<br/>Git & GitHub · Jupyter Notebook<br/>VS Code · MySQL</sub>
 
-</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,50:7A3E7E,100:F4A27C&height=2&section=header" alt=""/> <br/> <div align="center">
-
-<sub><b>CHAPTER 03</b>  ·  PROJECTS</sub>
-
+</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7A3E7E,50:D9667A,100:F4A27C&height=120&section=header&text=CHAPTER%2003%20%C2%B7%20PROJECTS&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 03 · PROJECTS"/> <br/> <div align="center">
 Featured Projects
 
 <sub>Ideas in motion / experiments turned into built work</sub>
@@ -144,10 +135,7 @@ The lab is always active. I keep exploring new concepts, testing approaches, and
 
 <a href="https://github.com/alt-hell?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-1B1B3A?style=flat-square&logo=github&logoColor=FFF1E0&labelColor=1B1B3A&color=F4A27C" alt="Explore all repositories"/></a>
 
-</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FAD7A0,50:D9667A,100:0B1026&height=2&section=header" alt=""/> <br/> <div align="center">
-
-<sub><b>CHAPTER 04</b>  ·  NEXT</sub>
-
+</td> </tr> </table> </div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D9667A,50:7A3E7E,100:2A1B4F&height=120&section=header&text=CHAPTER%2004%20%C2%B7%20NEXT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=fadeIn" alt="CHAPTER 04 · NEXT"/> <br/> <div align="center">
 What's Next?
 <br/> <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="360" alt="Animated 3D statistics"/>
 
@@ -155,10 +143,7 @@ What's Next?
 
 <table> <tr> <td align="center" width="20%"><sub><b>RAG</b></sub><br/><br/>Advanced retrieval, reranking, and grounded generation</td> <td align="center" width="20%"><sub><b>AGENTS</b></sub><br/><br/>Agentic AI and multi-agent collaboration</td> <td align="center" width="20%"><sub><b>LLM LAB</b></sub><br/><br/>Evaluation, reliability, and performance</td> <td align="center" width="20%"><sub><b>MLOPS</b></sub><br/><br/>Deployment and production workflows</td> <td align="center" width="20%"><sub><b>PYTORCH</b></sub><br/><br/>Deeper foundations and intelligent applications</td> </tr> </table> <br/>
 Learn deeply. Build boldly. Share generously.
-</div> <br/> <div align="center">
-
-<sub><b>CHAPTER 05</b>  ·  CONNECT</sub>
-
+</div> <br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:2A1B4F,100:3E8E9C&height=120&section=header&text=CHAPTER%2005%20%C2%B7%20CONNECT&fontSize=22&fontColor=FFF1E0&fontAlignY=42&animation=twinkling" alt="CHAPTER 05 · CONNECT"/> <div align="center">
 Let's Connect
 
 Building something meaningful in Data or AI? Let's connect, exchange ideas, and create.
